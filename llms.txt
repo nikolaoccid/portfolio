@@ -13,6 +13,8 @@
 - [Home](https://occidentale.eu/): work, public repositories, stack, contact
 - [507 to 8: skipping a SQLite migration](https://occidentale.eu/notes/507-to-8.html): how a 10,000-step test project showed an offline-first React Native app needed two algorithm fixes, not a storage migration
 
+- [Full text of this site](https://occidentale.eu/llms-full.txt): this summary plus the complete write-up as plain text
+
 ## Public repositories
 
 - [family-tracker-mobile](https://github.com/nikolaoccid/family-tracker-mobile): Expo / React Native app for location sharing with geofenced safe zones, chat and alerts (master's thesis)

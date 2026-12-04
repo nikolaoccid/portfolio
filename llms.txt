@@ -1,12 +1,34 @@
 # Nikola Occidentale
 
-> Software engineer in Split, Croatia. Works with React Native, Next.js, Node.js and TypeScript; takes mobile and web products from client scope to store release and runs them in production.
+> Senior software engineer in Split, Croatia, working remotely (CET, 4h+ overlap with US Eastern) as a B2B contractor through his own EU company. Works with React Native, Next.js, Node.js and TypeScript; takes mobile and web products from client scope to store release and runs them in production. Recent work: offline sync, caching and release tooling.
 
 ## Work
 
+Product studio, senior software engineer, Jun 2025 to present:
+
 - Esports event app (Expo / React Native): led a team of four; 20k daily active users at the event peak; store rating from 2 to 4 stars; own over-the-air update server (CI signs the update, S3, Go update server, the app verifies the signature) so fixes reach users in about 2 minutes; four languages including right-to-left Arabic; Next.js API layer with caching and live scores over one SSE stream (Go, protobuf).
-- Construction inspection app (offline-first React Native + Ruby on Rails): store reads per tap cut from 507 to 8, which made a planned SQLite migration unnecessary; offline actions safe to retry (idempotency keys, ordered queue, duplicate checks on the server).
-- Stylight and mybestbrands (Inspiration Commerce Group): moved stylight.de (11 locales) from a legacy Java frontend to a Next.js 15 / Turborepo monorepo, with redirects and structured data for SEO.
+- Construction inspection app (offline-first React Native + Ruby on Rails): store reads per tap cut from 507 to 8, which made a planned SQLite migration unnecessary; offline actions safe to retry (idempotency keys, ordered queue, duplicate checks on the server); fixed partial downloads, endless upload retries and an Android crash on parallel location requests.
+- Launch site for an esports tournament series, shipped in two weeks (Next.js on AWS EKS).
+- US client: Expo, NestJS and Next.js features with end-to-end and OpenAPI contract tests.
+
+Inspiration Commerce Group (Stylight, mybestbrands), software engineer, Apr 2024 to Jun 2025:
+
+- Moved stylight.de (11 locales) and mybestbrands.de from a legacy Java frontend to a Next.js 15 / Turborepo monorepo: one Pulumi stack per locale, GitHub Actions deploys.
+- Migration SEO: 301/410 redirects in middleware, breadcrumbs for 19 page types, crawlable navigation, JSON-LD.
+- Product-tagging service (NestJS, Fastify, Prisma): a 5-level category tree and 21 filter dimensions.
+- Site-wide redesign in the Java monolith (Spring) behind a LaunchDarkly A/B test.
+
+Contract work, software engineer, May 2022 to Apr 2024:
+
+- PhasedConnect: main backend developer; NestJS / PostgreSQL service integrating Zoom, Teams and Webex, an Outlook add-in in React, Azure environments and CI/CD.
+- QuickCash Pay: NestJS / Postgres services for a money-transfer product; React and React Native apps.
+- HR Cloud: C# / .NET features.
+
+## Education and languages
+
+- Master's in Applied Computing, University of Split. Thesis: Family Tracker, a geofencing app (Expo, NestJS).
+- Bachelor's in Computing, University of Split. The thesis app has tracked attendance for the Svi Zajedno NGO since 2023.
+- English (C1), Croatian (native).
 
 ## Pages
 
@@ -24,11 +46,13 @@
 
 ## Stack
 
-- Languages: TypeScript, JavaScript; also Go, Ruby, Java
+- Languages: TypeScript, JavaScript, SQL; also Go, Ruby, Java, C#
 - Mobile: React Native (Expo and bare), iOS and Android
-- Web: React, Next.js, Node.js, NestJS
+- Web: React, Next.js, Node.js, NestJS, Fastify
+- Frontend: TanStack Query, Zustand, Tailwind CSS, React Navigation, Apollo Client
 - Data: PostgreSQL, Prisma, Redis; REST, GraphQL, SSE, WebSockets
-- Ops: GitHub Actions, Docker, AWS, Fastlane, Expo Updates, Sentry
+- Testing: Jest, Vitest, React Testing Library; end-to-end and OpenAPI contract tests
+- Ops: GitHub Actions, Docker, AWS, Azure, Pulumi, Fastlane, Expo Updates, LaunchDarkly, Sentry
 
 ## Contact
 

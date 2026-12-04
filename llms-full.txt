@@ -33,6 +33,7 @@ Contract work, software engineer, May 2022 to Apr 2024:
 ## Pages
 
 - [Home](https://occidentale.eu/): work, public repositories, stack, contact
+- [Activity Tracker live demo](https://demo.occidentale.eu): the attendance and activity tracking platform built for a Croatian NGO, running on fictional data; click DEMO on the login page
 - [507 to 8: skipping a SQLite migration](https://occidentale.eu/notes/507-to-8.html): how a 10,000-step test project showed an offline-first React Native app needed two algorithm fixes, not a storage migration
 
 - [Full text of this site](https://occidentale.eu/llms-full.txt): this summary plus the complete write-up as plain text

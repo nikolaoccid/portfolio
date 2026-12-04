@@ -128,12 +128,19 @@
       "@type": "ListItem",
       "position": 11,
       "item": {
-       "@id": "https://occidentale.eu/#activity-tracker-frontend"
+       "@id": "https://occidentale.eu/#activity-tracker-demo"
       }
      },
      {
       "@type": "ListItem",
       "position": 12,
+      "item": {
+       "@id": "https://occidentale.eu/#activity-tracker-frontend"
+      }
+     },
+     {
+      "@type": "ListItem",
+      "position": 13,
       "item": {
        "@id": "https://occidentale.eu/#activity-tracker-backend"
       }
@@ -178,12 +185,28 @@
     "experienceRequirements": "Professional software engineering since May 2022."
    },
    "knowsAbout": [
-    "TypeScript",
-    "JavaScript",
-    "Go",
+    {
+     "@type": "Thing",
+     "name": "TypeScript",
+     "sameAs": "https://en.wikipedia.org/wiki/TypeScript"
+    },
+    {
+     "@type": "Thing",
+     "name": "JavaScript",
+     "sameAs": "https://en.wikipedia.org/wiki/JavaScript"
+    },
+    {
+     "@type": "Thing",
+     "name": "Go",
+     "sameAs": "https://en.wikipedia.org/wiki/Go_(programming_language)"
+    },
     "Ruby",
     "Java",
-    "React Native",
+    {
+     "@type": "Thing",
+     "name": "React Native",
+     "sameAs": "https://en.wikipedia.org/wiki/React_Native"
+    },
     "Expo",
     "iOS",
     "Android",
@@ -191,32 +214,71 @@
     "Offline-first mobile apps",
     "Expo Updates",
     "Fastlane",
-    "React",
-    "Next.js",
-    "Node.js",
-    "NestJS",
-    "Ruby on Rails",
+    {
+     "@type": "Thing",
+     "name": "React",
+     "sameAs": "https://en.wikipedia.org/wiki/React_(software)"
+    },
+    {
+     "@type": "Thing",
+     "name": "Next.js",
+     "sameAs": "https://en.wikipedia.org/wiki/Next.js"
+    },
+    {
+     "@type": "Thing",
+     "name": "Node.js",
+     "sameAs": "https://en.wikipedia.org/wiki/Node.js"
+    },
+    {
+     "@type": "Thing",
+     "name": "NestJS",
+     "sameAs": "https://en.wikipedia.org/wiki/NestJS"
+    },
+    {
+     "@type": "Thing",
+     "name": "Ruby on Rails",
+     "sameAs": "https://en.wikipedia.org/wiki/Ruby_on_Rails"
+    },
     "Turborepo",
     "Internationalization and right-to-left layouts",
     "SEO and structured data",
-    "PostgreSQL",
+    {
+     "@type": "Thing",
+     "name": "PostgreSQL",
+     "sameAs": "https://en.wikipedia.org/wiki/PostgreSQL"
+    },
     "Prisma",
-    "Redis",
+    {
+     "@type": "Thing",
+     "name": "Redis",
+     "sameAs": "https://en.wikipedia.org/wiki/Redis"
+    },
     "TypeORM",
     "REST",
-    "GraphQL",
+    {
+     "@type": "Thing",
+     "name": "GraphQL",
+     "sameAs": "https://en.wikipedia.org/wiki/GraphQL"
+    },
     "Server-Sent Events",
     "WebSockets",
     "Protocol Buffers",
     "Caching",
     "GitHub Actions",
-    "Docker",
-    "AWS",
+    {
+     "@type": "Thing",
+     "name": "Docker",
+     "sameAs": "https://en.wikipedia.org/wiki/Docker_(software)"
+    },
+    {
+     "@type": "Thing",
+     "name": "AWS",
+     "sameAs": "https://en.wikipedia.org/wiki/Amazon_Web_Services"
+    },
     "Amazon S3",
     "Sentry",
     "CI/CD",
     "Code signing",
-    "React.js",
     "SQL",
     "C#",
     ".NET",
@@ -271,16 +333,37 @@
      "@id": "https://occidentale.eu/#unist"
     },
     {
-     "@id": "https://occidentale.eu/#icg"
+     "@type": "EmployeeRole",
+     "roleName": "Software Engineer",
+     "startDate": "2024-04",
+     "endDate": "2025-06",
+     "alumniOf": {
+      "@id": "https://occidentale.eu/#icg"
+     }
     },
     {
-     "@id": "https://occidentale.eu/#phasedconnect"
+     "@type": "EmployeeRole",
+     "roleName": "Software Engineer (contract), main backend developer",
+     "description": "Contract work between May 2022 and Apr 2024.",
+     "alumniOf": {
+      "@id": "https://occidentale.eu/#phasedconnect"
+     }
     },
     {
-     "@id": "https://occidentale.eu/#quickcash-pay"
+     "@type": "EmployeeRole",
+     "roleName": "Software Engineer (contract)",
+     "description": "Contract work between May 2022 and Apr 2024.",
+     "alumniOf": {
+      "@id": "https://occidentale.eu/#quickcash-pay"
+     }
     },
     {
-     "@id": "https://occidentale.eu/#hr-cloud"
+     "@type": "EmployeeRole",
+     "roleName": "Software Engineer (contract)",
+     "description": "Contract work between May 2022 and Apr 2024.",
+     "alumniOf": {
+      "@id": "https://occidentale.eu/#hr-cloud"
+     }
     }
    ],
    "hasCredential": [
@@ -292,7 +375,10 @@
      "recognizedBy": {
       "@id": "https://occidentale.eu/#unist"
      },
-     "about": "Thesis: Family Tracker, a geofencing app built with Expo and NestJS."
+     "about": "Thesis: Family Tracker, a geofencing app built with Expo and NestJS.",
+     "subjectOf": {
+      "@id": "https://occidentale.eu/#masters-thesis"
+     }
     },
     {
      "@type": "EducationalOccupationalCredential",
@@ -302,12 +388,24 @@
      "recognizedBy": {
       "@id": "https://occidentale.eu/#unist"
      },
-     "about": "Thesis: attendance and activity tracker for the Svi Zajedno NGO, in production since 2023."
+     "about": "Thesis: attendance and activity tracker for the Svi Zajedno NGO, in production since 2023.",
+     "subjectOf": {
+      "@id": "https://occidentale.eu/#bachelors-thesis"
+     }
     }
    ],
    "workLocation": {
     "@type": "VirtualLocation",
     "name": "Remote (CET), 4h+ overlap with US Eastern"
+   },
+   "worksFor": {
+    "@type": "EmployeeRole",
+    "roleName": "Senior Software Engineer",
+    "startDate": "2025-06",
+    "worksFor": {
+     "@type": "Organization",
+     "name": "Product studio (name withheld)"
+    }
    }
   },
   {
@@ -479,6 +577,37 @@
    }
   },
   {
+   "@type": "WebApplication",
+   "@id": "https://occidentale.eu/#activity-tracker-demo",
+   "name": "Activity Tracker (live demo)",
+   "url": "https://demo.occidentale.eu",
+   "description": "Live demo of the Activity Tracker platform: attendance and activity tracking built for a Croatian NGO, in production since 2023. Runs on fictional data that resets every 45 minutes; click DEMO on the login page.",
+   "applicationCategory": "BusinessApplication",
+   "operatingSystem": "Web",
+   "browserRequirements": "Requires JavaScript",
+   "isAccessibleForFree": true,
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "EUR"
+   },
+   "keywords": "React, TypeScript, NestJS, PostgreSQL, role-based access, statistics, Excel export",
+   "author": {
+    "@id": "https://occidentale.eu/#nikola"
+   },
+   "creator": {
+    "@id": "https://occidentale.eu/#nikola"
+   },
+   "isBasedOn": [
+    {
+     "@id": "https://occidentale.eu/#activity-tracker-frontend"
+    },
+    {
+     "@id": "https://occidentale.eu/#activity-tracker-backend"
+    }
+   ]
+  },
+  {
    "@type": "SoftwareSourceCode",
    "@id": "https://occidentale.eu/#activity-tracker-frontend",
    "name": "activity-tracker-frontend",
@@ -491,11 +620,7 @@
     "@id": "https://occidentale.eu/#nikola"
    },
    "targetProduct": {
-    "@type": "WebApplication",
-    "name": "Activity Tracker demo",
-    "url": "https://demo.occidentale.eu",
-    "applicationCategory": "BusinessApplication",
-    "operatingSystem": "Web"
+    "@id": "https://occidentale.eu/#activity-tracker-demo"
    }
   },
   {
@@ -509,7 +634,124 @@
    "runtimePlatform": "Node.js / NestJS, PostgreSQL",
    "author": {
     "@id": "https://occidentale.eu/#nikola"
+   },
+   "targetProduct": {
+    "@id": "https://occidentale.eu/#activity-tracker-demo"
    }
+  },
+  {
+   "@type": "Thesis",
+   "@id": "https://occidentale.eu/#masters-thesis",
+   "name": "Family Tracker, a geofencing app (master's thesis)",
+   "inSupportOf": "Master's in Applied Computing",
+   "author": {
+    "@id": "https://occidentale.eu/#nikola"
+   },
+   "sourceOrganization": {
+    "@id": "https://occidentale.eu/#unist"
+   },
+   "datePublished": "2025",
+   "about": [
+    "Geofencing",
+    "Location sharing",
+    "Expo",
+    "NestJS"
+   ],
+   "workExample": [
+    {
+     "@id": "https://occidentale.eu/#family-tracker-mobile"
+    },
+    {
+     "@id": "https://occidentale.eu/#family-tracker"
+    }
+   ]
+  },
+  {
+   "@type": "Thesis",
+   "@id": "https://occidentale.eu/#bachelors-thesis",
+   "name": "Attendance and activity tracker for the Svi Zajedno NGO (bachelor's thesis)",
+   "inSupportOf": "Bachelor's in Computing",
+   "author": {
+    "@id": "https://occidentale.eu/#nikola"
+   },
+   "sourceOrganization": {
+    "@id": "https://occidentale.eu/#unist"
+   },
+   "about": [
+    "Attendance tracking",
+    "Non-profit software",
+    "React",
+    "NestJS",
+    "PostgreSQL"
+   ],
+   "workExample": [
+    {
+     "@id": "https://occidentale.eu/#activity-tracker-frontend"
+    },
+    {
+     "@id": "https://occidentale.eu/#activity-tracker-backend"
+    },
+    {
+     "@id": "https://occidentale.eu/#activity-tracker-demo"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://occidentale.eu/#faq",
+   "isPartOf": {
+    "@id": "https://occidentale.eu/#page"
+   },
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What does Nikola work with?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "React Native (Expo and bare), Next.js, Node.js, NestJS and TypeScript. I take mobile and web products from client scope to store release and keep them running in production."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What has he shipped recently?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The official app of a major esports event (20k daily active users at the peak, store rating from 2 to 4 stars) with its own over-the-air update server, an offline-first construction inspection app, and the move of stylight.de (11 locales) to Next.js."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Where is he based, and what hours does he work?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Split, Croatia (CET). I work remotely, with 4 or more hours of overlap with US Eastern."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How does he work with clients?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "As a B2B contractor through my own EU company."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is there something to try or read?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A live demo of the Activity Tracker at demo.occidentale.eu (fictional data, click DEMO on the login page), four public repositories on GitHub, and a write-up on skipping a SQLite migration."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How to get in touch?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Email nikola@occidentale.eu."
+     }
+    }
+   ]
   }
  ]
 }
@@ -525,7 +767,7 @@
   <p class="lead">Senior software engineer in Split, Croatia. React Native, Next.js, Node.js, TypeScript.</p>
   <p>I take React Native and Next.js products from client scope to store release and keep them running in production. Most of my recent work is offline sync, caching and release tooling.</p>
   <p class="meta">Remote (CET), 4h+ overlap with US Eastern. B2B contractor through my own EU company.</p>
-  <p class="links"><a href="mailto:nikola@occidentale.eu">email</a><a href="https://github.com/nikolaoccid">github</a><a href="https://www.linkedin.com/in/nikola-occidentale/">linkedin</a></p>
+  <p class="links"><a href="mailto:nikola@occidentale.eu">email</a><a rel="me" href="https://github.com/nikolaoccid">github</a><a rel="me" href="https://www.linkedin.com/in/nikola-occidentale/">linkedin</a></p>
 
   <dl class="metrics">
     <div><dt>daily_users_peak</dt><dd>20k</dd></div>
@@ -618,6 +860,16 @@
     <dt>master's</dt><dd>Applied Computing, University of Split. Thesis: Family Tracker, a geofencing app (Expo, NestJS).</dd>
     <dt>bachelor's</dt><dd>Computing, University of Split. The thesis app has tracked attendance for the Svi Zajedno NGO since 2023.</dd>
     <dt>spoken</dt><dd>English (C1), Croatian (native)</dd>
+  </dl>
+
+  <h2><span class="prompt" aria-hidden="true">$ </span><span class="cmd" aria-hidden="true">cat </span>faq.txt</h2>
+  <dl class="faq">
+    <dt>What does Nikola work with?</dt><dd>React Native (Expo and bare), Next.js, Node.js, NestJS and TypeScript. I take mobile and web products from client scope to store release and keep them running in production.</dd>
+    <dt>What has he shipped recently?</dt><dd>The official app of a major esports event (20k daily active users at the peak, store rating from 2 to 4 stars) with its own over-the-air update server, an offline-first construction inspection app, and the move of stylight.de (11 locales) to Next.js.</dd>
+    <dt>Where is he based, and what hours does he work?</dt><dd>Split, Croatia (CET). I work remotely, with 4 or more hours of overlap with US Eastern.</dd>
+    <dt>How does he work with clients?</dt><dd>As a B2B contractor through my own EU company.</dd>
+    <dt>Is there something to try or read?</dt><dd>A live demo of the Activity Tracker at <a href="https://demo.occidentale.eu">demo.occidentale.eu</a> (fictional data, click DEMO on the login page), four public repositories on GitHub, and <a href="/notes/507-to-8.html">a write-up on skipping a SQLite migration</a>.</dd>
+    <dt>How to get in touch?</dt><dd>Email <a href="mailto:nikola@occidentale.eu">nikola@occidentale.eu</a>.</dd>
   </dl>
 
   <h2><span class="prompt" aria-hidden="true">$ </span><span class="cmd" aria-hidden="true">mail </span>nikola</h2>

@@ -1,0 +1,35 @@
+# Nikola Occidentale
+
+> Software engineer in Split, Croatia. Works with React Native, Next.js, Node.js and TypeScript; takes mobile and web products from client scope to store release and runs them in production.
+
+## Work
+
+- Esports event app (Expo / React Native): led a team of four; 20k daily active users at the event peak; store rating from 2 to 4 stars; own over-the-air update server (CI signs the update, S3, Go update server, the app verifies the signature) so fixes reach users in about 2 minutes; four languages including right-to-left Arabic; Next.js API layer with caching and live scores over one SSE stream (Go, protobuf).
+- Construction inspection app (offline-first React Native + Ruby on Rails): store reads per tap cut from 507 to 8, which made a planned SQLite migration unnecessary; offline actions safe to retry (idempotency keys, ordered queue, duplicate checks on the server).
+- Stylight and mybestbrands (Inspiration Commerce Group): moved stylight.de (11 locales) from a legacy Java frontend to a Next.js 15 / Turborepo monorepo, with redirects and structured data for SEO.
+
+## Pages
+
+- [Home](https://occidentale.eu/): work, public repositories, stack, contact
+- [507 to 8: skipping a SQLite migration](https://occidentale.eu/notes/507-to-8.html): how a 10,000-step test project showed an offline-first React Native app needed two algorithm fixes, not a storage migration
+
+## Public repositories
+
+- [family-tracker-mobile](https://github.com/nikolaoccid/family-tracker-mobile): Expo / React Native app for location sharing with geofenced safe zones, chat and alerts (master's thesis)
+- [family-tracker](https://github.com/nikolaoccid/family-tracker): its NestJS API (TypeORM, PostgreSQL, Stripe, Google sign-in)
+- [activity-tracker-frontend](https://github.com/nikolaoccid/activity-tracker-frontend): activity and attendance tracker for a Croatian NGO, in production since 2023 ([live demo](https://demo.occidentale.eu), fictional data)
+- [activity-tracker-backend](https://github.com/nikolaoccid/activity-tracker-backend): its NestJS / PostgreSQL API
+
+## Stack
+
+- Languages: TypeScript, JavaScript; also Go, Ruby, Java
+- Mobile: React Native (Expo and bare), iOS and Android
+- Web: React, Next.js, Node.js, NestJS
+- Data: PostgreSQL, Prisma, Redis; REST, GraphQL, SSE, WebSockets
+- Ops: GitHub Actions, Docker, AWS, Fastlane, Expo Updates, Sentry
+
+## Contact
+
+- Email: nikola@occidentale.eu
+- GitHub: https://github.com/nikolaoccid
+- LinkedIn: https://www.linkedin.com/in/nikola-occidentale/

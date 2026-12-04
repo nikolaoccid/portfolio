@@ -146,6 +146,9 @@
       }
      }
     ]
+   },
+   "primaryImageOfPage": {
+    "@id": "https://occidentale.eu/#photo"
    }
   },
   {
@@ -155,7 +158,15 @@
    "givenName": "Nikola",
    "familyName": "Occidentale",
    "url": "https://occidentale.eu/",
-   "image": "https://occidentale.eu/og.png",
+   "image": {
+    "@type": "ImageObject",
+    "@id": "https://occidentale.eu/#photo",
+    "url": "https://occidentale.eu/nikola.jpg",
+    "contentUrl": "https://occidentale.eu/nikola.jpg",
+    "width": 800,
+    "height": 800,
+    "caption": "Nikola Occidentale"
+   },
    "jobTitle": "Senior Software Engineer",
    "description": "Senior software engineer in Split, Croatia, working remotely. Takes React Native and Next.js products from client scope to store release and keeps them running in production. Recent work: offline sync, caching and release tooling.",
    "email": "mailto:nikola@occidentale.eu",
@@ -763,6 +774,7 @@
 <body>
 <main>
   <p class="cmd"><span class="prompt" aria-hidden="true">nikola@occidentale:~$ </span><span aria-hidden="true">whoami</span></p>
+  <img class="photo" src="/nikola-240.jpg" width="120" height="120" alt="Portrait of Nikola Occidentale">
   <h1>Nikola Occidentale</h1>
   <p class="lead">Senior software engineer in Split, Croatia. React Native, Next.js, Node.js, TypeScript.</p>
   <p>I take React Native and Next.js products from client scope to store release and keep them running in production. Most of my recent work is offline sync, caching and release tooling.</p>

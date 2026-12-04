@@ -21,10 +21,12 @@ h1 { font-size: 1.9rem; line-height: 1.2; margin: .3rem 0 .4rem; font-weight: 70
 h2 { font-size: 1rem; margin: 3rem 0 1rem; font-weight: 600; }
 h3 { font-size: 1rem; margin: 0; font-weight: 600; }
 p { margin: 0 0 .8rem; }
+.photo { float: right; margin: 0 0 .75rem 1rem; border-radius: 6px; border: 1px solid var(--line); }
+@media (max-width: 34rem) { .photo { width: 84px; height: 84px; } }
 .lead { color: var(--muted); margin: 0 0 1rem; }
 .links a { margin-right: 1.25rem; white-space: nowrap; }
 
-.metrics { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1px; background: var(--line); border: 1px solid var(--line); margin: 1.25rem 0 0; }
+.metrics { clear: both; display: grid; grid-template-columns: repeat(2, 1fr); gap: 1px; background: var(--line); border: 1px solid var(--line); margin: 1.25rem 0 0; }
 .metrics div { background: var(--panel); padding: .75rem .9rem; }
 @media (min-width: 40rem) { .metrics { grid-template-columns: repeat(4, 1fr); } }
 .metrics dt { color: var(--muted); font-size: .8rem; }

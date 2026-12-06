@@ -1,6 +1,6 @@
 # Nikola Occidentale
 
-> Senior software engineer in Split, Croatia, working remotely (CET, 4h+ overlap with US Eastern) as a B2B contractor through his own EU company. Works with React Native, Next.js, Node.js and TypeScript; takes mobile and web products from client scope to store release and runs them in production. Recent work: offline sync, caching and release tooling.
+> Senior software engineer in Split, Croatia, working remotely (CET, 5h+ overlap with US Pacific) as a B2B contractor through his own EU company. Works with React Native, Next.js, Node.js and TypeScript; takes mobile and web products from client scope to store release and runs them in production. Recent work: offline sync, caching and release tooling.
 
 ## Work
 
